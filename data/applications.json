@@ -1,0 +1,10 @@
+[
+  { "name": "checkout-web", "team": "Storefront", "environment": "production", "description": "Customer-facing checkout and cart experience", "dependencies": ["react", "react-dom", "react-router", "styled-components", "axios", "webpack", "css-loader", "date-fns"] },
+  { "name": "payments-api", "team": "Payments", "environment": "production", "description": "Card authorisation and settlement service", "dependencies": ["express", "stripe", "pg", "jsonwebtoken", "winston", "helmet", "cors"] },
+  { "name": "identity-service", "team": "Platform", "environment": "production", "description": "Authentication, sessions and token issuance", "dependencies": ["express", "jsonwebtoken", "bcrypt", "redis", "pg", "cors", "winston"] },
+  { "name": "merchant-portal", "team": "Storefront", "environment": "production", "description": "Merchant self-service dashboard and reporting", "dependencies": ["react", "react-dom", "react-router", "axios", "webpack", "svgo", "moment"] },
+  { "name": "events-ingestor", "team": "Data", "environment": "production", "description": "Batch and streaming ingestion into the warehouse", "dependencies": ["amqplib", "csv-parse", "pg", "winston", "fast-xml-parser"] },
+  { "name": "partner-gateway", "team": "Platform", "environment": "production", "description": "Outbound integrations with third-party partners", "dependencies": ["express", "node-fetch", "request", "ua-parser-js", "morgan", "compression"] },
+  { "name": "mobile-bff", "team": "Mobile", "environment": "production", "description": "Backend-for-frontend serving the mobile clients", "dependencies": ["express", "socket.io", "redis", "jsonwebtoken", "sharp", "multer"] },
+  { "name": "internal-admin", "team": "Internal Tools", "environment": "staging", "description": "Internal operations console, staging only", "dependencies": ["react", "react-dom", "webpack-dev-server", "handlebars", "eslint", "jest", "typescript", "prettier"] }
+]

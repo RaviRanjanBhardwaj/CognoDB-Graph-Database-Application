@@ -1,0 +1,5334 @@
+[
+  {
+    "name": "express",
+    "version": "4.18.2",
+    "description": "Fast, unopinionated, minimalist web framework",
+    "weeklyDownloads": 31000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson",
+      "wtodd"
+    ],
+    "dependencies": [
+      {
+        "name": "body-parser",
+        "range": "^1.20.1",
+        "scope": "prod"
+      },
+      {
+        "name": "send",
+        "range": "^0.18.0",
+        "scope": "prod"
+      },
+      {
+        "name": "serve-static",
+        "range": "^1.15.0",
+        "scope": "prod"
+      },
+      {
+        "name": "qs",
+        "range": "^6.11.0",
+        "scope": "prod"
+      },
+      {
+        "name": "finalhandler",
+        "range": "^1.2.0",
+        "scope": "prod"
+      },
+      {
+        "name": "proxy-addr",
+        "range": "^2.0.7",
+        "scope": "prod"
+      },
+      {
+        "name": "type-is",
+        "range": "^1.6.18",
+        "scope": "prod"
+      },
+      {
+        "name": "path-to-regexp",
+        "range": "^0.1.7",
+        "scope": "prod"
+      },
+      {
+        "name": "cookie",
+        "range": "^0.5.0",
+        "scope": "prod"
+      },
+      {
+        "name": "debug",
+        "range": "^2.6.9",
+        "scope": "prod"
+      },
+      {
+        "name": "accepts",
+        "range": "^1.3.8",
+        "scope": "prod"
+      },
+      {
+        "name": "content-disposition",
+        "range": "^0.5.4",
+        "scope": "prod"
+      },
+      {
+        "name": "utils-merge",
+        "range": "^1.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "methods",
+        "range": "^1.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "vary",
+        "range": "^1.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "fresh",
+        "range": "^0.5.2",
+        "scope": "prod"
+      },
+      {
+        "name": "merge-descriptors",
+        "range": "^1.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "escape-html",
+        "range": "^1.0.3",
+        "scope": "prod"
+      },
+      {
+        "name": "encodeurl",
+        "range": "^1.0.2",
+        "scope": "prod"
+      },
+      {
+        "name": "parseurl",
+        "range": "^1.3.3",
+        "scope": "prod"
+      },
+      {
+        "name": "array-flatten",
+        "range": "^1.1.1",
+        "scope": "prod"
+      },
+      {
+        "name": "cookie-signature",
+        "range": "^1.0.6",
+        "scope": "prod"
+      },
+      {
+        "name": "statuses",
+        "range": "^2.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "setprototypeof",
+        "range": "^1.2.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "body-parser",
+    "version": "1.20.1",
+    "description": "Node.js body parsing middleware",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "raw-body",
+        "range": "^2.5.1",
+        "scope": "prod"
+      },
+      {
+        "name": "qs",
+        "range": "^6.11.0",
+        "scope": "prod"
+      },
+      {
+        "name": "type-is",
+        "range": "^1.6.18",
+        "scope": "prod"
+      },
+      {
+        "name": "http-errors",
+        "range": "^2.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "content-type",
+        "range": "^1.0.4",
+        "scope": "prod"
+      },
+      {
+        "name": "debug",
+        "range": "^2.6.9",
+        "scope": "prod"
+      },
+      {
+        "name": "on-finished",
+        "range": "^2.4.1",
+        "scope": "prod"
+      },
+      {
+        "name": "bytes",
+        "range": "^3.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "destroy",
+        "range": "^1.2.0",
+        "scope": "prod"
+      },
+      {
+        "name": "unpipe",
+        "range": "^1.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "raw-body",
+    "version": "2.5.1",
+    "description": "Get and validate the raw body of a readable stream",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "iconv-lite",
+        "range": "^0.4.24",
+        "scope": "prod"
+      },
+      {
+        "name": "http-errors",
+        "range": "^2.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "bytes",
+        "range": "^3.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "unpipe",
+        "range": "^1.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "iconv-lite",
+    "version": "0.4.24",
+    "description": "Convert character encodings in pure JavaScript",
+    "weeklyDownloads": 42000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": [
+      {
+        "name": "safer-buffer",
+        "range": "^2.1.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "safer-buffer",
+    "version": "2.1.2",
+    "description": "Modern Buffer API polyfill without footguns",
+    "weeklyDownloads": 45000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "http-errors",
+    "version": "2.0.0",
+    "description": "Create HTTP error objects",
+    "weeklyDownloads": 33000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "statuses",
+        "range": "^2.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "depd",
+        "range": "^2.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "setprototypeof",
+        "range": "^1.2.0",
+        "scope": "prod"
+      },
+      {
+        "name": "toidentifier",
+        "range": "^1.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "inherits",
+        "range": "^2.0.4",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "qs",
+    "version": "6.9.6",
+    "description": "Querystring parser with nesting support",
+    "weeklyDownloads": 38000000,
+    "license": "BSD-3-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": [
+      {
+        "name": "side-channel",
+        "range": "^1.0.4",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "side-channel",
+    "version": "1.0.4",
+    "description": "Store information about any JS value in a side channel",
+    "weeklyDownloads": 36000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": [
+      {
+        "name": "get-intrinsic",
+        "range": "^1.1.3",
+        "scope": "prod"
+      },
+      {
+        "name": "call-bind",
+        "range": "^1.0.2",
+        "scope": "prod"
+      },
+      {
+        "name": "object-inspect",
+        "range": "^1.12.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "get-intrinsic",
+    "version": "1.2.0",
+    "description": "Get and robustly cache all JS language-level intrinsics",
+    "weeklyDownloads": 40000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": [
+      {
+        "name": "has-symbols",
+        "range": "^1.0.3",
+        "scope": "prod"
+      },
+      {
+        "name": "function-bind",
+        "range": "^1.1.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "call-bind",
+    "version": "1.0.2",
+    "description": "Robustly call-bind a function",
+    "weeklyDownloads": 39000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": [
+      {
+        "name": "get-intrinsic",
+        "range": "^1.1.3",
+        "scope": "prod"
+      },
+      {
+        "name": "function-bind",
+        "range": "^1.1.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "has-symbols",
+    "version": "1.0.3",
+    "description": "Determine if the JS environment has Symbol support",
+    "weeklyDownloads": 41000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "function-bind",
+    "version": "1.1.1",
+    "description": "Implementation of Function.prototype.bind",
+    "weeklyDownloads": 43000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "object-inspect",
+    "version": "1.12.3",
+    "description": "String representations of objects in Node and the browser",
+    "weeklyDownloads": 37000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "send",
+    "version": "0.18.0",
+    "description": "Streaming static file server with Range and conditional-GET support",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "mime",
+        "range": "^1.6.0",
+        "scope": "prod"
+      },
+      {
+        "name": "http-errors",
+        "range": "^2.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "on-finished",
+        "range": "^2.4.1",
+        "scope": "prod"
+      },
+      {
+        "name": "range-parser",
+        "range": "^1.2.1",
+        "scope": "prod"
+      },
+      {
+        "name": "destroy",
+        "range": "^1.2.0",
+        "scope": "prod"
+      },
+      {
+        "name": "etag",
+        "range": "^1.8.1",
+        "scope": "prod"
+      },
+      {
+        "name": "fresh",
+        "range": "^0.5.2",
+        "scope": "prod"
+      },
+      {
+        "name": "debug",
+        "range": "^2.6.9",
+        "scope": "prod"
+      },
+      {
+        "name": "encodeurl",
+        "range": "^1.0.2",
+        "scope": "prod"
+      },
+      {
+        "name": "escape-html",
+        "range": "^1.0.3",
+        "scope": "prod"
+      },
+      {
+        "name": "statuses",
+        "range": "^2.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "ms",
+        "range": "^2.1.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "serve-static",
+    "version": "1.15.0",
+    "description": "Serve static files",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "send",
+        "range": "^0.18.0",
+        "scope": "prod"
+      },
+      {
+        "name": "encodeurl",
+        "range": "^1.0.2",
+        "scope": "prod"
+      },
+      {
+        "name": "escape-html",
+        "range": "^1.0.3",
+        "scope": "prod"
+      },
+      {
+        "name": "parseurl",
+        "range": "^1.3.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "finalhandler",
+    "version": "1.2.0",
+    "description": "Node.js final http responder",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "on-finished",
+        "range": "^2.4.1",
+        "scope": "prod"
+      },
+      {
+        "name": "statuses",
+        "range": "^2.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "debug",
+        "range": "^2.6.9",
+        "scope": "prod"
+      },
+      {
+        "name": "escape-html",
+        "range": "^1.0.3",
+        "scope": "prod"
+      },
+      {
+        "name": "parseurl",
+        "range": "^1.3.3",
+        "scope": "prod"
+      },
+      {
+        "name": "unpipe",
+        "range": "^1.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "proxy-addr",
+    "version": "2.0.7",
+    "description": "Determine address of proxied request",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "forwarded",
+        "range": "^0.2.0",
+        "scope": "prod"
+      },
+      {
+        "name": "ipaddr.js",
+        "range": "^1.9.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "type-is",
+    "version": "1.6.18",
+    "description": "Infer the content type of a request",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "media-typer",
+        "range": "^0.3.0",
+        "scope": "prod"
+      },
+      {
+        "name": "mime-types",
+        "range": "^2.1.35",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "accepts",
+    "version": "1.3.8",
+    "description": "Higher-level content negotiation",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "mime-types",
+        "range": "^2.1.35",
+        "scope": "prod"
+      },
+      {
+        "name": "negotiator",
+        "range": "^0.6.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "mime-types",
+    "version": "2.1.35",
+    "description": "The ultimate javascript content-type utility",
+    "weeklyDownloads": 40000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "mime-db",
+        "range": "^1.52.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "mime-db",
+    "version": "1.52.0",
+    "description": "Media type database",
+    "weeklyDownloads": 41000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "mime",
+    "version": "1.6.0",
+    "description": "A comprehensive library for mime-type mapping",
+    "weeklyDownloads": 25000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "brt-doyle"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "negotiator",
+    "version": "0.6.3",
+    "description": "HTTP content negotiation",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "media-typer",
+    "version": "0.3.0",
+    "description": "Simple RFC 6838 media type parser",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "content-type",
+    "version": "1.0.5",
+    "description": "Create and parse HTTP Content-Type header",
+    "weeklyDownloads": 32000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "content-disposition",
+    "version": "0.5.4",
+    "description": "Create and parse Content-Disposition header",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "safe-buffer",
+        "range": "^5.2.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "on-finished",
+    "version": "2.4.1",
+    "description": "Execute a callback when a request closes or finishes",
+    "weeklyDownloads": 31000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "ee-first",
+        "range": "^1.1.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "safe-buffer",
+    "version": "5.2.1",
+    "description": "Safer Node.js Buffer API",
+    "weeklyDownloads": 44000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ffischer"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "debug",
+    "version": "2.6.9",
+    "description": "Lightweight debugging utility",
+    "weeklyDownloads": 43000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "cmarchetti"
+    ],
+    "dependencies": [
+      {
+        "name": "ms",
+        "range": "^2.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "ms",
+    "version": "2.1.3",
+    "description": "Tiny millisecond conversion utility",
+    "weeklyDownloads": 44000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "cmarchetti"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "statuses",
+    "version": "2.0.1",
+    "description": "HTTP status utility",
+    "weeklyDownloads": 32000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "depd",
+    "version": "2.0.0",
+    "description": "Deprecate all the things",
+    "weeklyDownloads": 32000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "setprototypeof",
+    "version": "1.2.0",
+    "description": "A small polyfill for Object.setprototypeof",
+    "weeklyDownloads": 32000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "brt-doyle"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "toidentifier",
+    "version": "1.0.1",
+    "description": "Convert a string of words to a JavaScript identifier",
+    "weeklyDownloads": 31000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "inherits",
+    "version": "2.0.4",
+    "description": "Browser-friendly inheritance",
+    "weeklyDownloads": 42000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "ee-first",
+    "version": "1.1.1",
+    "description": "Return the first event in a set of event emitters",
+    "weeklyDownloads": 31000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jm-schrei"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "unpipe",
+    "version": "1.0.0",
+    "description": "Unpipe a stream from all destinations",
+    "weeklyDownloads": 31000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "destroy",
+    "version": "1.2.0",
+    "description": "Destroy a stream if possible",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jm-schrei"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "bytes",
+    "version": "3.1.2",
+    "description": "Utility to parse a string bytes to bytes and vice-versa",
+    "weeklyDownloads": 32000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "brt-doyle"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "escape-html",
+    "version": "1.0.3",
+    "description": "Escape string for use in HTML",
+    "weeklyDownloads": 31000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jm-schrei"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "encodeurl",
+    "version": "1.0.2",
+    "description": "Encode a URL to a percent-encoded form",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "parseurl",
+    "version": "1.3.3",
+    "description": "Parse a URL with memoization",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "fresh",
+    "version": "0.5.2",
+    "description": "HTTP response freshness testing",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "etag",
+    "version": "1.8.1",
+    "description": "Create simple HTTP ETags",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "vary",
+    "version": "1.1.2",
+    "description": "Manipulate the HTTP Vary header",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "range-parser",
+    "version": "1.2.1",
+    "description": "Range header field string parser",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "methods",
+    "version": "1.1.2",
+    "description": "HTTP methods that Node.js supports",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "utils-merge",
+    "version": "1.0.1",
+    "description": "Merge the properties of two objects",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rsantos"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "merge-descriptors",
+    "version": "1.0.1",
+    "description": "Merge objects using descriptors",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jm-schrei"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "array-flatten",
+    "version": "1.1.1",
+    "description": "Flatten nested arrays",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "lstern"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "cookie-signature",
+    "version": "1.0.6",
+    "description": "Sign and unsign cookies",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "cmarchetti"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "cookie",
+    "version": "0.5.0",
+    "description": "HTTP server cookie parsing and serialization",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "forwarded",
+    "version": "0.2.0",
+    "description": "Parse HTTP X-Forwarded-For header",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "ipaddr.js",
+    "version": "1.9.1",
+    "description": "A library for manipulating IPv4 and IPv6 addresses",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pkowalski"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "path-to-regexp",
+    "version": "0.1.7",
+    "description": "Express-style path to regexp",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "lstern"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "react",
+    "version": "18.2.0",
+    "description": "React is a JavaScript library for building user interfaces",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "lin-hao",
+      "amoreau",
+      "gsorensen"
+    ],
+    "dependencies": [
+      {
+        "name": "loose-envify",
+        "range": "^1.4.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "react-dom",
+    "version": "18.2.0",
+    "description": "React package for working with the DOM",
+    "weeklyDownloads": 22000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "lin-hao",
+      "amoreau"
+    ],
+    "dependencies": [
+      {
+        "name": "react",
+        "range": "^18.2.0",
+        "scope": "prod"
+      },
+      {
+        "name": "scheduler",
+        "range": "^0.23.0",
+        "scope": "prod"
+      },
+      {
+        "name": "loose-envify",
+        "range": "^1.4.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "scheduler",
+    "version": "0.23.0",
+    "description": "Cooperative scheduler for the browser environment",
+    "weeklyDownloads": 22000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "lin-hao"
+    ],
+    "dependencies": [
+      {
+        "name": "loose-envify",
+        "range": "^1.4.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "loose-envify",
+    "version": "1.4.0",
+    "description": "Fast (and loose) selective process.env replacement",
+    "weeklyDownloads": 26000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rbeaulieu"
+    ],
+    "dependencies": [
+      {
+        "name": "js-tokens",
+        "range": "^4.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "js-tokens",
+    "version": "4.0.0",
+    "description": "A regex that tokenizes JavaScript",
+    "weeklyDownloads": 27000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rbeaulieu"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "prop-types",
+    "version": "15.8.1",
+    "description": "Runtime type checking for React props",
+    "weeklyDownloads": 20000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "lin-hao"
+    ],
+    "dependencies": [
+      {
+        "name": "loose-envify",
+        "range": "^1.4.0",
+        "scope": "prod"
+      },
+      {
+        "name": "object-assign",
+        "range": "^4.1.1",
+        "scope": "prod"
+      },
+      {
+        "name": "react-is",
+        "range": "^16.13.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "object-assign",
+    "version": "4.1.1",
+    "description": "ES2015 Object.assign ponyfill",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "react-is",
+    "version": "16.13.1",
+    "description": "Brand checking of React elements",
+    "weeklyDownloads": 21000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "lin-hao"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "react-router",
+    "version": "6.11.2",
+    "description": "Declarative routing for React",
+    "weeklyDownloads": 9000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "obiwale",
+      "j-park"
+    ],
+    "dependencies": [
+      {
+        "name": "react",
+        "range": "^18.2.0",
+        "scope": "prod"
+      },
+      {
+        "name": "@remix-run/router",
+        "range": "^1.6.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "@remix-run/router",
+    "version": "1.6.2",
+    "description": "Nested router implementation shared by React Router",
+    "weeklyDownloads": 9000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "obiwale"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "styled-components",
+    "version": "5.3.11",
+    "description": "CSS for the component age",
+    "weeklyDownloads": 5000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "nadia-b"
+    ],
+    "dependencies": [
+      {
+        "name": "react",
+        "range": "^18.2.0",
+        "scope": "prod"
+      },
+      {
+        "name": "postcss",
+        "range": "^8.4.21",
+        "scope": "prod"
+      },
+      {
+        "name": "@babel/helper-module-imports",
+        "range": "^7.21.4",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "webpack",
+    "version": "5.82.1",
+    "description": "Module and asset bundler",
+    "weeklyDownloads": 26000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tobias-r",
+      "elias-w"
+    ],
+    "dependencies": [
+      {
+        "name": "acorn",
+        "range": "^8.8.2",
+        "scope": "prod"
+      },
+      {
+        "name": "browserslist",
+        "range": "^4.21.5",
+        "scope": "prod"
+      },
+      {
+        "name": "loader-runner",
+        "range": "^4.3.0",
+        "scope": "prod"
+      },
+      {
+        "name": "schema-utils",
+        "range": "^3.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "terser-webpack-plugin",
+        "range": "^5.3.8",
+        "scope": "prod"
+      },
+      {
+        "name": "watchpack",
+        "range": "^2.4.0",
+        "scope": "prod"
+      },
+      {
+        "name": "tapable",
+        "range": "^2.2.1",
+        "scope": "prod"
+      },
+      {
+        "name": "graceful-fs",
+        "range": "^4.2.11",
+        "scope": "prod"
+      },
+      {
+        "name": "mime-types",
+        "range": "^2.1.35",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "webpack-dev-server",
+    "version": "4.15.0",
+    "description": "Development server for webpack",
+    "weeklyDownloads": 12000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "elias-w"
+    ],
+    "dependencies": [
+      {
+        "name": "webpack",
+        "range": "^5.82.1",
+        "scope": "dev"
+      },
+      {
+        "name": "ws",
+        "range": "^8.13.0",
+        "scope": "prod"
+      },
+      {
+        "name": "express",
+        "range": "^4.18.2",
+        "scope": "prod"
+      },
+      {
+        "name": "schema-utils",
+        "range": "^3.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "chokidar",
+        "range": "^3.5.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "schema-utils",
+    "version": "3.1.2",
+    "description": "Webpack schema validation utilities",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "elias-w"
+    ],
+    "dependencies": [
+      {
+        "name": "ajv",
+        "range": "^6.12.6",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "ajv",
+    "version": "6.12.6",
+    "description": "Another JSON Schema Validator",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "hnakamura"
+    ],
+    "dependencies": [
+      {
+        "name": "fast-deep-equal",
+        "range": "^3.1.3",
+        "scope": "prod"
+      },
+      {
+        "name": "json-schema-traverse",
+        "range": "^0.4.1",
+        "scope": "prod"
+      },
+      {
+        "name": "uri-js",
+        "range": "^4.4.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "fast-deep-equal",
+    "version": "3.1.3",
+    "description": "Fast deep equal comparison",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "hnakamura"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "json-schema-traverse",
+    "version": "0.4.1",
+    "description": "Traverse JSON Schema keywords",
+    "weeklyDownloads": 27000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "hnakamura"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "uri-js",
+    "version": "4.4.1",
+    "description": "RFC 3986 compliant URI parser",
+    "weeklyDownloads": 27000000,
+    "license": "BSD-2-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "gbaptiste"
+    ],
+    "dependencies": [
+      {
+        "name": "punycode",
+        "range": "^2.3.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "punycode",
+    "version": "2.3.0",
+    "description": "A robust Punycode converter",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ohlsson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "terser-webpack-plugin",
+    "version": "5.3.8",
+    "description": "Terser plugin for webpack",
+    "weeklyDownloads": 23000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "elias-w"
+    ],
+    "dependencies": [
+      {
+        "name": "terser",
+        "range": "^5.17.1",
+        "scope": "prod"
+      },
+      {
+        "name": "schema-utils",
+        "range": "^3.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "jest-worker",
+        "range": "^27.5.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "terser",
+    "version": "5.17.1",
+    "description": "JavaScript parser, mangler and compressor toolkit for ES6+",
+    "weeklyDownloads": 22000000,
+    "license": "BSD-2-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "mvoss"
+    ],
+    "dependencies": [
+      {
+        "name": "acorn",
+        "range": "^8.8.2",
+        "scope": "prod"
+      },
+      {
+        "name": "source-map-support",
+        "range": "^0.5.21",
+        "scope": "prod"
+      },
+      {
+        "name": "commander",
+        "range": "^2.20.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "acorn",
+    "version": "8.8.2",
+    "description": "ECMAScript parser",
+    "weeklyDownloads": 27000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "mvoss"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "source-map-support",
+    "version": "0.5.21",
+    "description": "Fixes stack traces for files with source maps",
+    "weeklyDownloads": 20000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "mvoss"
+    ],
+    "dependencies": [
+      {
+        "name": "source-map",
+        "range": "^0.6.1",
+        "scope": "prod"
+      },
+      {
+        "name": "buffer-from",
+        "range": "^1.1.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "source-map",
+    "version": "0.6.1",
+    "description": "Generates and consumes source maps",
+    "weeklyDownloads": 26000000,
+    "license": "BSD-3-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "mvoss"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "buffer-from",
+    "version": "1.1.2",
+    "description": "A ponyfill for Buffer.from",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ffischer"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "jest-worker",
+    "version": "27.5.1",
+    "description": "Module for executing heavy tasks under forked processes",
+    "weeklyDownloads": 21000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "yliang"
+    ],
+    "dependencies": [
+      {
+        "name": "supports-color",
+        "range": "^8.1.1",
+        "scope": "prod"
+      },
+      {
+        "name": "merge-stream",
+        "range": "^2.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "merge-stream",
+    "version": "2.0.0",
+    "description": "Merge multiple streams into one interleaved stream",
+    "weeklyDownloads": 22000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "yliang"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "loader-runner",
+    "version": "4.3.0",
+    "description": "Runs webpack loaders",
+    "weeklyDownloads": 23000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tobias-r"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "watchpack",
+    "version": "2.4.0",
+    "description": "Wrapper library for directory and file watching",
+    "weeklyDownloads": 23000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tobias-r"
+    ],
+    "dependencies": [
+      {
+        "name": "graceful-fs",
+        "range": "^4.2.11",
+        "scope": "prod"
+      },
+      {
+        "name": "glob-to-regexp",
+        "range": "^0.4.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "glob-to-regexp",
+    "version": "0.4.1",
+    "description": "Convert globs to regular expressions",
+    "weeklyDownloads": 23000000,
+    "license": "BSD-2-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "tobias-r"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "tapable",
+    "version": "2.2.1",
+    "description": "Plugin architecture used by webpack",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tobias-r"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "graceful-fs",
+    "version": "4.2.11",
+    "description": "Drop-in replacement for fs with added functionality",
+    "weeklyDownloads": 35000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "loader-utils",
+    "version": "2.0.2",
+    "description": "Utilities for webpack loaders",
+    "weeklyDownloads": 18000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tobias-r"
+    ],
+    "dependencies": [
+      {
+        "name": "json5",
+        "range": "^2.2.3",
+        "scope": "prod"
+      },
+      {
+        "name": "big.js",
+        "range": "^5.2.2",
+        "scope": "prod"
+      },
+      {
+        "name": "emojis-list",
+        "range": "^3.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "json5",
+    "version": "2.2.1",
+    "description": "JSON for humans",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "arjun-n"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "big.js",
+    "version": "5.2.2",
+    "description": "Arbitrary-precision decimal arithmetic",
+    "weeklyDownloads": 17000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "arjun-n"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "emojis-list",
+    "version": "3.0.0",
+    "description": "Complete list of standard emojis",
+    "weeklyDownloads": 17000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "zmensah"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "css-loader",
+    "version": "6.7.3",
+    "description": "CSS loader module for webpack",
+    "weeklyDownloads": 13000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "elias-w"
+    ],
+    "dependencies": [
+      {
+        "name": "loader-utils",
+        "range": "^2.0.4",
+        "scope": "prod"
+      },
+      {
+        "name": "postcss",
+        "range": "^8.4.21",
+        "scope": "prod"
+      },
+      {
+        "name": "semver",
+        "range": "^7.3.8",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "postcss",
+    "version": "8.4.21",
+    "description": "Tool for transforming styles with JS plugins",
+    "weeklyDownloads": 25000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": [
+      {
+        "name": "nanoid",
+        "range": "^3.3.6",
+        "scope": "prod"
+      },
+      {
+        "name": "picocolors",
+        "range": "^1.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "source-map-js",
+        "range": "^1.0.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "nanoid",
+    "version": "3.3.6",
+    "description": "A tiny, secure URL-friendly unique string ID generator",
+    "weeklyDownloads": 22000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "picocolors",
+    "version": "1.0.0",
+    "description": "The tiniest and the fastest library for terminal output formatting",
+    "weeklyDownloads": 26000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "source-map-js",
+    "version": "1.0.2",
+    "description": "Generates and consumes source maps",
+    "weeklyDownloads": 24000000,
+    "license": "BSD-3-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "autoprefixer",
+    "version": "10.4.14",
+    "description": "Parse CSS and add vendor prefixes",
+    "weeklyDownloads": 14000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": [
+      {
+        "name": "postcss",
+        "range": "^8.4.21",
+        "scope": "prod"
+      },
+      {
+        "name": "browserslist",
+        "range": "^4.21.5",
+        "scope": "prod"
+      },
+      {
+        "name": "caniuse-lite",
+        "range": "^1.0.30001489",
+        "scope": "prod"
+      },
+      {
+        "name": "picocolors",
+        "range": "^1.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "browserslist",
+    "version": "4.21.5",
+    "description": "Share target browsers between build tools",
+    "weeklyDownloads": 25000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": [
+      {
+        "name": "caniuse-lite",
+        "range": "^1.0.30001489",
+        "scope": "prod"
+      },
+      {
+        "name": "electron-to-chromium",
+        "range": "^1.4.284",
+        "scope": "prod"
+      },
+      {
+        "name": "node-releases",
+        "range": "^2.0.12",
+        "scope": "prod"
+      },
+      {
+        "name": "update-browserslist-db",
+        "range": "^1.0.11",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "caniuse-lite",
+    "version": "1.0.30001489",
+    "description": "Browser support tables for front-end web technologies",
+    "weeklyDownloads": 25000000,
+    "license": "CC-BY-4.0",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "electron-to-chromium",
+    "version": "1.4.284",
+    "description": "Provides a list of Electron-to-Chromium version mappings",
+    "weeklyDownloads": 24000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "kbrennan"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "node-releases",
+    "version": "2.0.12",
+    "description": "Node.js releases data",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "update-browserslist-db",
+    "version": "1.0.11",
+    "description": "CLI tool to update caniuse-lite",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "svetlana-i"
+    ],
+    "dependencies": [
+      {
+        "name": "picocolors",
+        "range": "^1.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "escalade",
+        "range": "^3.1.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "escalade",
+    "version": "3.1.1",
+    "description": "A tiny utility to walk up parent directories",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "lstern"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "@babel/core",
+    "version": "7.21.8",
+    "description": "Babel compiler core",
+    "weeklyDownloads": 23000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "nadia-b",
+      "j-park"
+    ],
+    "dependencies": [
+      {
+        "name": "@babel/parser",
+        "range": "^7.21.8",
+        "scope": "prod"
+      },
+      {
+        "name": "@babel/traverse",
+        "range": "^7.21.5",
+        "scope": "prod"
+      },
+      {
+        "name": "@babel/types",
+        "range": "^7.21.5",
+        "scope": "prod"
+      },
+      {
+        "name": "@babel/generator",
+        "range": "^7.21.5",
+        "scope": "prod"
+      },
+      {
+        "name": "json5",
+        "range": "^2.2.3",
+        "scope": "prod"
+      },
+      {
+        "name": "semver",
+        "range": "^7.3.8",
+        "scope": "prod"
+      },
+      {
+        "name": "debug",
+        "range": "^4.3.4",
+        "scope": "prod"
+      },
+      {
+        "name": "convert-source-map",
+        "range": "^1.9.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "@babel/parser",
+    "version": "7.21.8",
+    "description": "A JavaScript parser",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "nadia-b"
+    ],
+    "dependencies": [
+      {
+        "name": "@babel/types",
+        "range": "^7.21.5",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "@babel/types",
+    "version": "7.21.5",
+    "description": "Babel AST node definitions",
+    "weeklyDownloads": 25000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "nadia-b"
+    ],
+    "dependencies": [
+      {
+        "name": "to-fast-properties",
+        "range": "^2.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "to-fast-properties",
+    "version": "2.0.0",
+    "description": "Force V8 to use fast properties for an object",
+    "weeklyDownloads": 25000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "@babel/traverse",
+    "version": "7.21.5",
+    "description": "Traverse and update the Babel AST",
+    "weeklyDownloads": 23000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "nadia-b"
+    ],
+    "dependencies": [
+      {
+        "name": "@babel/types",
+        "range": "^7.21.5",
+        "scope": "prod"
+      },
+      {
+        "name": "@babel/parser",
+        "range": "^7.21.8",
+        "scope": "prod"
+      },
+      {
+        "name": "globals",
+        "range": "^11.12.0",
+        "scope": "prod"
+      },
+      {
+        "name": "debug",
+        "range": "^4.3.4",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "@babel/generator",
+    "version": "7.21.5",
+    "description": "Turns a Babel AST into code",
+    "weeklyDownloads": 23000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "nadia-b"
+    ],
+    "dependencies": [
+      {
+        "name": "@babel/types",
+        "range": "^7.21.5",
+        "scope": "prod"
+      },
+      {
+        "name": "jsesc",
+        "range": "^2.5.2",
+        "scope": "prod"
+      },
+      {
+        "name": "source-map",
+        "range": "^0.6.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "@babel/helper-module-imports",
+    "version": "7.21.4",
+    "description": "Babel helper for module imports",
+    "weeklyDownloads": 21000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "nadia-b"
+    ],
+    "dependencies": [
+      {
+        "name": "@babel/types",
+        "range": "^7.21.5",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "jsesc",
+    "version": "2.5.2",
+    "description": "Escape strings for use in JavaScript string literals",
+    "weeklyDownloads": 23000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ohlsson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "globals",
+    "version": "11.12.0",
+    "description": "Global identifiers from different JavaScript environments",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "convert-source-map",
+    "version": "1.9.0",
+    "description": "Converts a source-map between formats",
+    "weeklyDownloads": 22000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "mvoss"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "lodash",
+    "version": "4.17.20",
+    "description": "Lodash modular utilities",
+    "weeklyDownloads": 50000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jm-schrei"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "lodash.merge",
+    "version": "4.6.1",
+    "description": "The lodash method _.merge exported as a module",
+    "weeklyDownloads": 20000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jm-schrei"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "lodash.template",
+    "version": "4.5.0",
+    "description": "The lodash method _.template exported as a module",
+    "weeklyDownloads": 8000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jm-schrei"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "minimist",
+    "version": "1.2.5",
+    "description": "Parse argument options",
+    "weeklyDownloads": 45000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "semver",
+    "version": "7.3.8",
+    "description": "The semantic version parser used by npm",
+    "weeklyDownloads": 40000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "lru-cache",
+        "range": "^6.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "lru-cache",
+    "version": "6.0.0",
+    "description": "A cache object that deletes the least-recently-used items",
+    "weeklyDownloads": 38000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "yallist",
+        "range": "^4.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "yallist",
+    "version": "4.0.0",
+    "description": "Yet another linked list",
+    "weeklyDownloads": 37000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "chalk",
+    "version": "4.1.2",
+    "description": "Terminal string styling done right",
+    "weeklyDownloads": 35000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": [
+      {
+        "name": "ansi-styles",
+        "range": "^4.3.0",
+        "scope": "prod"
+      },
+      {
+        "name": "supports-color",
+        "range": "^7.2.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "ansi-styles",
+    "version": "4.3.0",
+    "description": "ANSI escape codes for styling strings in the terminal",
+    "weeklyDownloads": 36000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": [
+      {
+        "name": "color-convert",
+        "range": "^2.0.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "color-convert",
+    "version": "2.0.1",
+    "description": "Plain color conversion functions",
+    "weeklyDownloads": 35000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "hlindqvist"
+    ],
+    "dependencies": [
+      {
+        "name": "color-name",
+        "range": "^1.1.4",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "color-name",
+    "version": "1.1.4",
+    "description": "A list of color names and its values",
+    "weeklyDownloads": 35000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "hlindqvist"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "supports-color",
+    "version": "8.1.1",
+    "description": "Detect whether a terminal supports color",
+    "weeklyDownloads": 34000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": [
+      {
+        "name": "has-flag",
+        "range": "^4.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "has-flag",
+    "version": "4.0.0",
+    "description": "Check if argv has a specific flag",
+    "weeklyDownloads": 34000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "strip-ansi",
+    "version": "6.0.1",
+    "description": "Strip ANSI escape codes from a string",
+    "weeklyDownloads": 34000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": [
+      {
+        "name": "ansi-regex",
+        "range": "^5.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "ansi-regex",
+    "version": "5.0.0",
+    "description": "Regular expression for matching ANSI escape codes",
+    "weeklyDownloads": 34000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "commander",
+    "version": "2.20.3",
+    "description": "The complete solution for node.js command-line programs",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rsantos"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "yargs",
+    "version": "17.7.2",
+    "description": "Yargs the modern, pirate-themed successor to optimist",
+    "weeklyDownloads": 15000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "kmurthy"
+    ],
+    "dependencies": [
+      {
+        "name": "cliui",
+        "range": "^8.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "yargs-parser",
+        "range": "^21.1.1",
+        "scope": "prod"
+      },
+      {
+        "name": "string-width",
+        "range": "^4.2.3",
+        "scope": "prod"
+      },
+      {
+        "name": "escalade",
+        "range": "^3.1.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "yargs-parser",
+    "version": "21.1.1",
+    "description": "The mighty option parser used by yargs",
+    "weeklyDownloads": 16000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "kmurthy"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "cliui",
+    "version": "8.0.1",
+    "description": "Easily create complex multi-column command-line-interfaces",
+    "weeklyDownloads": 15000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "kmurthy"
+    ],
+    "dependencies": [
+      {
+        "name": "string-width",
+        "range": "^4.2.3",
+        "scope": "prod"
+      },
+      {
+        "name": "strip-ansi",
+        "range": "^6.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "wrap-ansi",
+        "range": "^7.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "string-width",
+    "version": "4.2.3",
+    "description": "Get the visual width of a string",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": [
+      {
+        "name": "strip-ansi",
+        "range": "^6.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "emoji-regex",
+        "range": "^8.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "is-fullwidth-code-point",
+        "range": "^3.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "wrap-ansi",
+    "version": "7.0.0",
+    "description": "Wordwrap a string with ANSI escape codes",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": [
+      {
+        "name": "string-width",
+        "range": "^4.2.3",
+        "scope": "prod"
+      },
+      {
+        "name": "strip-ansi",
+        "range": "^6.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "ansi-styles",
+        "range": "^4.3.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "emoji-regex",
+    "version": "8.0.0",
+    "description": "A regular expression to match all Emoji-only symbols",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ohlsson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "is-fullwidth-code-point",
+    "version": "3.0.0",
+    "description": "Check if the character is a full-width code point",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "glob",
+    "version": "7.2.3",
+    "description": "A little globber",
+    "weeklyDownloads": 32000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "minimatch",
+        "range": "^3.0.5",
+        "scope": "prod"
+      },
+      {
+        "name": "inherits",
+        "range": "^2.0.4",
+        "scope": "prod"
+      },
+      {
+        "name": "once",
+        "range": "^1.4.0",
+        "scope": "prod"
+      },
+      {
+        "name": "path-is-absolute",
+        "range": "^1.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "fs.realpath",
+        "range": "^1.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "inflight",
+        "range": "^1.0.6",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "minimatch",
+    "version": "3.0.4",
+    "description": "A glob matcher in JavaScript",
+    "weeklyDownloads": 33000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "brace-expansion",
+        "range": "^1.1.11",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "brace-expansion",
+    "version": "1.1.11",
+    "description": "Brace expansion as known from sh/bash",
+    "weeklyDownloads": 33000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": [
+      {
+        "name": "balanced-match",
+        "range": "^1.0.2",
+        "scope": "prod"
+      },
+      {
+        "name": "concat-map",
+        "range": "^0.0.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "balanced-match",
+    "version": "1.0.2",
+    "description": "Match balanced character pairs",
+    "weeklyDownloads": 33000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "concat-map",
+    "version": "0.0.1",
+    "description": "Concatenative map for arrays",
+    "weeklyDownloads": 32000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "once",
+    "version": "1.4.0",
+    "description": "Run a function exactly one time",
+    "weeklyDownloads": 33000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "wrappy",
+        "range": "^1.0.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "wrappy",
+    "version": "1.0.2",
+    "description": "Callback wrapping utility",
+    "weeklyDownloads": 33000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "inflight",
+    "version": "1.0.6",
+    "description": "Add callbacks to requests in flight to avoid async duplication",
+    "weeklyDownloads": 32000000,
+    "license": "ISC",
+    "deprecated": true,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "once",
+        "range": "^1.4.0",
+        "scope": "prod"
+      },
+      {
+        "name": "wrappy",
+        "range": "^1.0.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "path-is-absolute",
+    "version": "1.0.1",
+    "description": "Check if a path is absolute",
+    "weeklyDownloads": 31000000,
+    "license": "MIT",
+    "deprecated": true,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "fs.realpath",
+    "version": "1.0.0",
+    "description": "Use node's fs.realpath with a fallback",
+    "weeklyDownloads": 31000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "rimraf",
+    "version": "3.0.2",
+    "description": "A deep deletion module for node",
+    "weeklyDownloads": 30000000,
+    "license": "ISC",
+    "deprecated": true,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "glob",
+        "range": "^7.2.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "chokidar",
+    "version": "3.5.3",
+    "description": "Minimal and efficient cross-platform file watching library",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pkowalski"
+    ],
+    "dependencies": [
+      {
+        "name": "anymatch",
+        "range": "^3.1.3",
+        "scope": "prod"
+      },
+      {
+        "name": "braces",
+        "range": "^3.0.2",
+        "scope": "prod"
+      },
+      {
+        "name": "readdirp",
+        "range": "^3.6.0",
+        "scope": "prod"
+      },
+      {
+        "name": "glob-parent",
+        "range": "^5.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "is-binary-path",
+        "range": "^2.1.0",
+        "scope": "prod"
+      },
+      {
+        "name": "normalize-path",
+        "range": "^3.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "anymatch",
+    "version": "3.1.3",
+    "description": "Matches strings against configurable strings, globs and regular expressions",
+    "weeklyDownloads": 26000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "pkowalski"
+    ],
+    "dependencies": [
+      {
+        "name": "normalize-path",
+        "range": "^3.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "picomatch",
+        "range": "^2.3.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "braces",
+    "version": "3.0.2",
+    "description": "Bash-like brace expansion",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": [
+      {
+        "name": "fill-range",
+        "range": "^7.0.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "fill-range",
+    "version": "7.0.1",
+    "description": "Fill in a range of numbers or letters",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": [
+      {
+        "name": "to-regex-range",
+        "range": "^5.0.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "to-regex-range",
+    "version": "5.0.1",
+    "description": "Pass two numbers, get a regex-compatible source string",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": [
+      {
+        "name": "is-number",
+        "range": "^7.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "is-number",
+    "version": "7.0.0",
+    "description": "Returns true if the value is a finite number",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "micromatch",
+    "version": "4.0.5",
+    "description": "Glob matching for JavaScript",
+    "weeklyDownloads": 26000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": [
+      {
+        "name": "braces",
+        "range": "^3.0.2",
+        "scope": "prod"
+      },
+      {
+        "name": "picomatch",
+        "range": "^2.3.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "picomatch",
+    "version": "2.3.1",
+    "description": "Blazing fast and accurate glob matcher",
+    "weeklyDownloads": 27000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "readdirp",
+    "version": "3.6.0",
+    "description": "Recursive version of fs.readdir with streaming API",
+    "weeklyDownloads": 26000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pkowalski"
+    ],
+    "dependencies": [
+      {
+        "name": "picomatch",
+        "range": "^2.3.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "glob-parent",
+    "version": "5.1.1",
+    "description": "Extract the non-magic parent path from a glob string",
+    "weeklyDownloads": 27000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "pkowalski"
+    ],
+    "dependencies": [
+      {
+        "name": "is-glob",
+        "range": "^4.0.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "is-glob",
+    "version": "4.0.3",
+    "description": "Returns true if the given string looks like a glob pattern",
+    "weeklyDownloads": 27000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": [
+      {
+        "name": "is-extglob",
+        "range": "^2.1.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "is-extglob",
+    "version": "2.1.1",
+    "description": "Returns true if a string has an extglob",
+    "weeklyDownloads": 27000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "is-binary-path",
+    "version": "2.1.0",
+    "description": "Check if a file path is a binary file",
+    "weeklyDownloads": 26000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": [
+      {
+        "name": "binary-extensions",
+        "range": "^2.2.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "binary-extensions",
+    "version": "2.2.0",
+    "description": "List of binary file extensions",
+    "weeklyDownloads": 26000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "normalize-path",
+    "version": "3.0.0",
+    "description": "Normalize slashes in a file path",
+    "weeklyDownloads": 27000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "axios",
+    "version": "1.4.0",
+    "description": "Promise based HTTP client for the browser and node.js",
+    "weeklyDownloads": 38000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rsantos",
+      "aokafor"
+    ],
+    "dependencies": [
+      {
+        "name": "follow-redirects",
+        "range": "^1.15.2",
+        "scope": "prod"
+      },
+      {
+        "name": "form-data",
+        "range": "^4.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "proxy-from-env",
+        "range": "^1.1.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "follow-redirects",
+    "version": "1.15.2",
+    "description": "HTTP and HTTPS modules that follow redirects",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "gbaptiste"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "form-data",
+    "version": "4.0.0",
+    "description": "A library to create readable multipart/form-data streams",
+    "weeklyDownloads": 25000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "aokafor"
+    ],
+    "dependencies": [
+      {
+        "name": "combined-stream",
+        "range": "^1.0.8",
+        "scope": "prod"
+      },
+      {
+        "name": "mime-types",
+        "range": "^2.1.35",
+        "scope": "prod"
+      },
+      {
+        "name": "asynckit",
+        "range": "^0.4.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "combined-stream",
+    "version": "1.0.8",
+    "description": "A stream that emits multiple other streams one after another",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "aokafor"
+    ],
+    "dependencies": [
+      {
+        "name": "delayed-stream",
+        "range": "^1.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "delayed-stream",
+    "version": "1.0.0",
+    "description": "Buffers events from a stream until you are ready to handle them",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "aokafor"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "asynckit",
+    "version": "0.4.0",
+    "description": "Minimal async jobs utility library",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "aokafor"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "proxy-from-env",
+    "version": "1.1.0",
+    "description": "Offers getProxyForUrl to get the proxy URL for a URL",
+    "weeklyDownloads": 24000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "gbaptiste"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "node-fetch",
+    "version": "2.6.6",
+    "description": "A light-weight module that brings window.fetch to node.js",
+    "weeklyDownloads": 32000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ndiallo"
+    ],
+    "dependencies": [
+      {
+        "name": "whatwg-url",
+        "range": "^5.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "whatwg-url",
+    "version": "5.0.0",
+    "description": "An implementation of the WHATWG URL Standard",
+    "weeklyDownloads": 22000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ndiallo"
+    ],
+    "dependencies": [
+      {
+        "name": "tr46",
+        "range": "^0.0.3",
+        "scope": "prod"
+      },
+      {
+        "name": "webidl-conversions",
+        "range": "^3.0.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "tr46",
+    "version": "0.0.3",
+    "description": "An implementation of the Unicode UTS #46",
+    "weeklyDownloads": 22000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ndiallo"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "webidl-conversions",
+    "version": "3.0.1",
+    "description": "Implements the WebIDL algorithms for converting to and from JS values",
+    "weeklyDownloads": 22000000,
+    "license": "BSD-2-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "ndiallo"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "ws",
+    "version": "8.13.0",
+    "description": "Simple to use, blazing fast WebSocket client and server",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pkowalski"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "tough-cookie",
+    "version": "4.1.2",
+    "description": "RFC6265 Cookies and Cookie Jar for node.js",
+    "weeklyDownloads": 18000000,
+    "license": "BSD-3-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "nrahimi"
+    ],
+    "dependencies": [
+      {
+        "name": "psl",
+        "range": "^1.9.0",
+        "scope": "prod"
+      },
+      {
+        "name": "punycode",
+        "range": "^2.3.0",
+        "scope": "prod"
+      },
+      {
+        "name": "universalify",
+        "range": "^0.2.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "psl",
+    "version": "1.9.0",
+    "description": "Domain name parser based on the Public Suffix List",
+    "weeklyDownloads": 17000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "nrahimi"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "universalify",
+    "version": "0.2.0",
+    "description": "Make a callback- or promise-based function support both",
+    "weeklyDownloads": 17000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "nrahimi"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "request",
+    "version": "2.88.2",
+    "description": "Simplified HTTP request client",
+    "weeklyDownloads": 9000000,
+    "license": "Apache-2.0",
+    "deprecated": true,
+    "maintainers": [
+      "mirembe-k"
+    ],
+    "dependencies": [
+      {
+        "name": "tough-cookie",
+        "range": "^4.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "form-data",
+        "range": "^4.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "qs",
+        "range": "^6.11.0",
+        "scope": "prod"
+      },
+      {
+        "name": "mime-types",
+        "range": "^2.1.35",
+        "scope": "prod"
+      },
+      {
+        "name": "safe-buffer",
+        "range": "^5.2.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "jsonwebtoken",
+    "version": "9.0.0",
+    "description": "JSON Web Token implementation",
+    "weeklyDownloads": 14000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "isabela-c"
+    ],
+    "dependencies": [
+      {
+        "name": "jws",
+        "range": "^3.2.2",
+        "scope": "prod"
+      },
+      {
+        "name": "semver",
+        "range": "^7.3.8",
+        "scope": "prod"
+      },
+      {
+        "name": "lodash.merge",
+        "range": "^4.6.2",
+        "scope": "prod"
+      },
+      {
+        "name": "ms",
+        "range": "^2.1.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "jws",
+    "version": "3.2.2",
+    "description": "Implementation of JSON Web Signatures",
+    "weeklyDownloads": 14000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "isabela-c"
+    ],
+    "dependencies": [
+      {
+        "name": "jwa",
+        "range": "^1.4.1",
+        "scope": "prod"
+      },
+      {
+        "name": "safe-buffer",
+        "range": "^5.2.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "jwa",
+    "version": "1.4.1",
+    "description": "JWA implementation (supports all JWS algorithms)",
+    "weeklyDownloads": 14000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "isabela-c"
+    ],
+    "dependencies": [
+      {
+        "name": "safe-buffer",
+        "range": "^5.2.1",
+        "scope": "prod"
+      },
+      {
+        "name": "ecdsa-sig-formatter",
+        "range": "^1.0.11",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "ecdsa-sig-formatter",
+    "version": "1.0.11",
+    "description": "Translate ECDSA signatures between ASN.1/DER and JOSE-style",
+    "weeklyDownloads": 14000000,
+    "license": "Apache-2.0",
+    "deprecated": false,
+    "maintainers": [
+      "isabela-c"
+    ],
+    "dependencies": [
+      {
+        "name": "safe-buffer",
+        "range": "^5.2.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "bcrypt",
+    "version": "5.1.0",
+    "description": "A bcrypt library for NodeJS",
+    "weeklyDownloads": 2000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "zmensah"
+    ],
+    "dependencies": [
+      {
+        "name": "node-addon-api",
+        "range": "^5.1.0",
+        "scope": "prod"
+      },
+      {
+        "name": "node-pre-gyp",
+        "range": "^1.0.11",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "node-addon-api",
+    "version": "5.1.0",
+    "description": "Node.js API (N-API) header-only C++ wrapper",
+    "weeklyDownloads": 8000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "zmensah"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "node-pre-gyp",
+    "version": "1.0.11",
+    "description": "Node.js native addon binary install tool",
+    "weeklyDownloads": 7000000,
+    "license": "BSD-3-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "zmensah"
+    ],
+    "dependencies": [
+      {
+        "name": "tar",
+        "range": "^6.1.11",
+        "scope": "prod"
+      },
+      {
+        "name": "semver",
+        "range": "^7.3.8",
+        "scope": "prod"
+      },
+      {
+        "name": "rimraf",
+        "range": "^3.0.2",
+        "scope": "prod"
+      },
+      {
+        "name": "npmlog",
+        "range": "^6.0.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "tar",
+    "version": "6.1.6",
+    "description": "Tar for node",
+    "weeklyDownloads": 20000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "minipass",
+        "range": "^3.3.6",
+        "scope": "prod"
+      },
+      {
+        "name": "yallist",
+        "range": "^4.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "chownr",
+        "range": "^2.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "minipass",
+    "version": "3.3.6",
+    "description": "Minimal implementation of a PassThrough stream",
+    "weeklyDownloads": 20000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "yallist",
+        "range": "^4.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "chownr",
+    "version": "2.0.0",
+    "description": "Like chown -R",
+    "weeklyDownloads": 19000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "npmlog",
+    "version": "6.0.2",
+    "description": "Logger for npm",
+    "weeklyDownloads": 12000000,
+    "license": "ISC",
+    "deprecated": true,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "are-we-there-yet",
+        "range": "^3.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "gauge",
+        "range": "^4.0.4",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "are-we-there-yet",
+    "version": "3.0.1",
+    "description": "Keep track of the overall completion of many tasks",
+    "weeklyDownloads": 11000000,
+    "license": "ISC",
+    "deprecated": true,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "gauge",
+    "version": "4.0.4",
+    "description": "A terminal based horizontal gauge",
+    "weeklyDownloads": 11000000,
+    "license": "ISC",
+    "deprecated": true,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "string-width",
+        "range": "^4.2.3",
+        "scope": "prod"
+      },
+      {
+        "name": "strip-ansi",
+        "range": "^6.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "wide-align",
+        "range": "^1.1.5",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "wide-align",
+    "version": "1.1.5",
+    "description": "Align terminal text accounting for wide characters",
+    "weeklyDownloads": 11000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "string-width",
+        "range": "^4.2.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "pg",
+    "version": "8.11.0",
+    "description": "PostgreSQL client for node.js",
+    "weeklyDownloads": 6000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "fbianchi"
+    ],
+    "dependencies": [
+      {
+        "name": "pg-connection-string",
+        "range": "^2.6.0",
+        "scope": "prod"
+      },
+      {
+        "name": "pg-pool",
+        "range": "^3.6.0",
+        "scope": "prod"
+      },
+      {
+        "name": "pg-protocol",
+        "range": "^1.6.0",
+        "scope": "prod"
+      },
+      {
+        "name": "pg-types",
+        "range": "^2.2.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "pg-connection-string",
+    "version": "2.6.0",
+    "description": "Functions for dealing with a PostgresSQL connection string",
+    "weeklyDownloads": 6000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "fbianchi"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "pg-pool",
+    "version": "3.6.0",
+    "description": "Connection pool for node-postgres",
+    "weeklyDownloads": 6000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "fbianchi"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "pg-protocol",
+    "version": "1.6.0",
+    "description": "The postgres client/server binary protocol",
+    "weeklyDownloads": 6000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "fbianchi"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "pg-types",
+    "version": "2.2.0",
+    "description": "Query result type converters for node-postgres",
+    "weeklyDownloads": 6000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "fbianchi"
+    ],
+    "dependencies": [
+      {
+        "name": "postgres-array",
+        "range": "^2.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "postgres-date",
+        "range": "^1.0.7",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "postgres-array",
+    "version": "2.0.0",
+    "description": "Parse postgres array columns",
+    "weeklyDownloads": 6000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "fbianchi"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "postgres-date",
+    "version": "1.0.7",
+    "description": "Postgres date column parser",
+    "weeklyDownloads": 6000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "fbianchi"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "redis",
+    "version": "4.6.6",
+    "description": "A modern, high performance Redis client",
+    "weeklyDownloads": 3000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ssalvatierra"
+    ],
+    "dependencies": [
+      {
+        "name": "cluster-key-slot",
+        "range": "^1.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "generic-pool",
+        "range": "^3.9.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "cluster-key-slot",
+    "version": "1.1.2",
+    "description": "Generates CRC hashes for keys in a Redis cluster",
+    "weeklyDownloads": 4000000,
+    "license": "APLv2",
+    "deprecated": false,
+    "maintainers": [
+      "ssalvatierra"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "generic-pool",
+    "version": "3.9.0",
+    "description": "Generic resource pooling for Node.js",
+    "weeklyDownloads": 4000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ssalvatierra"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "mongoose",
+    "version": "7.2.0",
+    "description": "MongoDB object modeling designed to work in an asynchronous environment",
+    "weeklyDownloads": 2500000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pmontoya"
+    ],
+    "dependencies": [
+      {
+        "name": "mongodb",
+        "range": "^5.5.0",
+        "scope": "prod"
+      },
+      {
+        "name": "mpath",
+        "range": "^0.9.0",
+        "scope": "prod"
+      },
+      {
+        "name": "sift",
+        "range": "^16.0.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "mongodb",
+    "version": "5.5.0",
+    "description": "The official MongoDB driver for Node.js",
+    "weeklyDownloads": 3000000,
+    "license": "Apache-2.0",
+    "deprecated": false,
+    "maintainers": [
+      "pmontoya"
+    ],
+    "dependencies": [
+      {
+        "name": "bson",
+        "range": "^5.3.0",
+        "scope": "prod"
+      },
+      {
+        "name": "socks",
+        "range": "^2.7.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "bson",
+    "version": "5.3.0",
+    "description": "A bson parser for node.js and the browser",
+    "weeklyDownloads": 3000000,
+    "license": "Apache-2.0",
+    "deprecated": false,
+    "maintainers": [
+      "pmontoya"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "socks",
+    "version": "2.7.1",
+    "description": "Fully featured SOCKS proxy client",
+    "weeklyDownloads": 3000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tolsen"
+    ],
+    "dependencies": [
+      {
+        "name": "ip",
+        "range": "^2.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "smart-buffer",
+        "range": "^4.2.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "ip",
+    "version": "2.0.0",
+    "description": "IP address utilities for node.js",
+    "weeklyDownloads": 3000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tolsen"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "smart-buffer",
+    "version": "4.2.0",
+    "description": "A JavaScript Buffer wrapper for reading and writing",
+    "weeklyDownloads": 3000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tolsen"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "mpath",
+    "version": "0.9.0",
+    "description": "Object path access for Mongoose",
+    "weeklyDownloads": 2500000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pmontoya"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "sift",
+    "version": "16.0.1",
+    "description": "MongoDB query filtering in JavaScript",
+    "weeklyDownloads": 2500000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pmontoya"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "winston",
+    "version": "3.8.2",
+    "description": "A logger for just about everything",
+    "weeklyDownloads": 11000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rkovacs"
+    ],
+    "dependencies": [
+      {
+        "name": "logform",
+        "range": "^2.5.1",
+        "scope": "prod"
+      },
+      {
+        "name": "triple-beam",
+        "range": "^1.3.0",
+        "scope": "prod"
+      },
+      {
+        "name": "winston-transport",
+        "range": "^4.5.0",
+        "scope": "prod"
+      },
+      {
+        "name": "safe-stable-stringify",
+        "range": "^2.4.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "logform",
+    "version": "2.5.1",
+    "description": "An mutable object-based log format designed for chaining",
+    "weeklyDownloads": 11000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rkovacs"
+    ],
+    "dependencies": [
+      {
+        "name": "triple-beam",
+        "range": "^1.3.0",
+        "scope": "prod"
+      },
+      {
+        "name": "ms",
+        "range": "^2.1.3",
+        "scope": "prod"
+      },
+      {
+        "name": "safe-stable-stringify",
+        "range": "^2.4.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "triple-beam",
+    "version": "1.3.0",
+    "description": "Definitions of levels for logging purposes",
+    "weeklyDownloads": 11000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rkovacs"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "winston-transport",
+    "version": "4.5.0",
+    "description": "Base stream implementations for winston",
+    "weeklyDownloads": 11000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rkovacs"
+    ],
+    "dependencies": [
+      {
+        "name": "triple-beam",
+        "range": "^1.3.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "safe-stable-stringify",
+    "version": "2.4.3",
+    "description": "Deterministic and safely JSON.stringify to quickly serialize JavaScript objects",
+    "weeklyDownloads": 12000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rkovacs"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "cors",
+    "version": "2.8.5",
+    "description": "Node.js CORS middleware",
+    "weeklyDownloads": 15000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "vary",
+        "range": "^1.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "object-assign",
+        "range": "^4.1.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "helmet",
+    "version": "7.0.0",
+    "description": "Help secure Express apps with various HTTP headers",
+    "weeklyDownloads": 2500000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sattar-h"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "morgan",
+    "version": "1.10.0",
+    "description": "HTTP request logger middleware for node.js",
+    "weeklyDownloads": 6000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "on-finished",
+        "range": "^2.4.1",
+        "scope": "prod"
+      },
+      {
+        "name": "depd",
+        "range": "^2.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "basic-auth",
+        "range": "^2.0.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "basic-auth",
+    "version": "2.0.1",
+    "description": "Node.js basic auth parser",
+    "weeklyDownloads": 8000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "safe-buffer",
+        "range": "^5.2.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "compression",
+    "version": "1.7.4",
+    "description": "Node.js compression middleware",
+    "weeklyDownloads": 6000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "accepts",
+        "range": "^1.3.8",
+        "scope": "prod"
+      },
+      {
+        "name": "bytes",
+        "range": "^3.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "debug",
+        "range": "^2.6.9",
+        "scope": "prod"
+      },
+      {
+        "name": "on-headers",
+        "range": "^1.0.2",
+        "scope": "prod"
+      },
+      {
+        "name": "vary",
+        "range": "^1.1.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "on-headers",
+    "version": "1.0.2",
+    "description": "Execute a listener when a response is about to write headers",
+    "weeklyDownloads": 8000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "cookie-parser",
+    "version": "1.4.6",
+    "description": "Cookie parsing middleware",
+    "weeklyDownloads": 6000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "d-wilson"
+    ],
+    "dependencies": [
+      {
+        "name": "cookie",
+        "range": "^0.5.0",
+        "scope": "prod"
+      },
+      {
+        "name": "cookie-signature",
+        "range": "^1.0.6",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "multer",
+    "version": "1.4.5",
+    "description": "Middleware for handling multipart/form-data",
+    "weeklyDownloads": 2000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "mirembe-k"
+    ],
+    "dependencies": [
+      {
+        "name": "busboy",
+        "range": "^1.6.0",
+        "scope": "prod"
+      },
+      {
+        "name": "mkdirp",
+        "range": "^0.5.6",
+        "scope": "prod"
+      },
+      {
+        "name": "type-is",
+        "range": "^1.6.18",
+        "scope": "prod"
+      },
+      {
+        "name": "xtend",
+        "range": "^4.0.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "busboy",
+    "version": "1.6.0",
+    "description": "A streaming parser for HTML form data",
+    "weeklyDownloads": 12000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "mirembe-k"
+    ],
+    "dependencies": [
+      {
+        "name": "streamsearch",
+        "range": "^1.1.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "streamsearch",
+    "version": "1.1.0",
+    "description": "Streaming Boyer-Moore-Horspool searching",
+    "weeklyDownloads": 12000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "mirembe-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "mkdirp",
+    "version": "0.5.6",
+    "description": "Recursively mkdir, like mkdir -p",
+    "weeklyDownloads": 25000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": [
+      {
+        "name": "minimist",
+        "range": "^1.2.5",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "xtend",
+    "version": "4.0.2",
+    "description": "Extend like a boss",
+    "weeklyDownloads": 22000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "lstern"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "ua-parser-js",
+    "version": "0.7.22",
+    "description": "Lightweight JavaScript-based user-agent string parser",
+    "weeklyDownloads": 12000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "vhaugen"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "moment",
+    "version": "2.29.1",
+    "description": "Parse, validate, manipulate, and display dates",
+    "weeklyDownloads": 18000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "wchen"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "date-fns",
+    "version": "2.30.0",
+    "description": "Modern JavaScript date utility library",
+    "weeklyDownloads": 15000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tanaka-s"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "uuid",
+    "version": "9.0.0",
+    "description": "RFC4122 (v1, v4, and v5) UUIDs",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "gsorensen"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "dotenv",
+    "version": "16.0.3",
+    "description": "Loads environment variables from .env file",
+    "weeklyDownloads": 28000000,
+    "license": "BSD-2-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "mdubois"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "shell-quote",
+    "version": "1.7.2",
+    "description": "Quote and parse shell commands",
+    "weeklyDownloads": 8000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "nth-check",
+    "version": "2.0.0",
+    "description": "Parses and compiles CSS nth-checks to highly optimized functions",
+    "weeklyDownloads": 14000000,
+    "license": "BSD-2-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "elias-w"
+    ],
+    "dependencies": [
+      {
+        "name": "boolbase",
+        "range": "^1.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "boolbase",
+    "version": "1.0.0",
+    "description": "Two functions: One that returns true, one that returns false",
+    "weeklyDownloads": 14000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "elias-w"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "svgo",
+    "version": "2.8.0",
+    "description": "Node.js tool for optimizing SVG files",
+    "weeklyDownloads": 9000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "acardoso"
+    ],
+    "dependencies": [
+      {
+        "name": "css-select",
+        "range": "^4.3.0",
+        "scope": "prod"
+      },
+      {
+        "name": "csso",
+        "range": "^4.2.0",
+        "scope": "prod"
+      },
+      {
+        "name": "picocolors",
+        "range": "^1.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "css-select",
+    "version": "4.3.0",
+    "description": "A CSS selector compiler and engine",
+    "weeklyDownloads": 12000000,
+    "license": "BSD-2-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "acardoso"
+    ],
+    "dependencies": [
+      {
+        "name": "nth-check",
+        "range": "^2.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "boolbase",
+        "range": "^1.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "domutils",
+        "range": "^2.8.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "domutils",
+    "version": "2.8.0",
+    "description": "Utilities for working with htmlparser2's DOM",
+    "weeklyDownloads": 12000000,
+    "license": "BSD-2-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "acardoso"
+    ],
+    "dependencies": [
+      {
+        "name": "domhandler",
+        "range": "^4.3.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "domhandler",
+    "version": "4.3.1",
+    "description": "Handler for htmlparser2 that turns pages into a DOM",
+    "weeklyDownloads": 12000000,
+    "license": "BSD-2-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "acardoso"
+    ],
+    "dependencies": [
+      {
+        "name": "domelementtype",
+        "range": "^2.3.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "domelementtype",
+    "version": "2.3.0",
+    "description": "All the types of nodes in htmlparser2's DOM",
+    "weeklyDownloads": 12000000,
+    "license": "BSD-2-Clause",
+    "deprecated": false,
+    "maintainers": [
+      "acardoso"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "csso",
+    "version": "4.2.0",
+    "description": "CSS minifier with structural optimisations",
+    "weeklyDownloads": 9000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "acardoso"
+    ],
+    "dependencies": [
+      {
+        "name": "css-tree",
+        "range": "^1.1.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "css-tree",
+    "version": "1.1.3",
+    "description": "A tool set for CSS including parser and generator",
+    "weeklyDownloads": 10000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "acardoso"
+    ],
+    "dependencies": [
+      {
+        "name": "mdn-data",
+        "range": "^2.0.30",
+        "scope": "prod"
+      },
+      {
+        "name": "source-map",
+        "range": "^0.6.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "mdn-data",
+    "version": "2.0.30",
+    "description": "Open Web data by the Mozilla Developer Network",
+    "weeklyDownloads": 10000000,
+    "license": "CC0-1.0",
+    "deprecated": false,
+    "maintainers": [
+      "acardoso"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "cross-spawn",
+    "version": "7.0.3",
+    "description": "Cross platform child_process#spawn",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rbeaulieu"
+    ],
+    "dependencies": [
+      {
+        "name": "path-key",
+        "range": "^3.1.1",
+        "scope": "prod"
+      },
+      {
+        "name": "shebang-command",
+        "range": "^2.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "which",
+        "range": "^2.0.2",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "path-key",
+    "version": "3.1.1",
+    "description": "Get the PATH environment variable key cross-platform",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "shebang-command",
+    "version": "2.0.0",
+    "description": "Get the command from a shebang",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "kbrennan"
+    ],
+    "dependencies": [
+      {
+        "name": "shebang-regex",
+        "range": "^3.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "shebang-regex",
+    "version": "3.0.0",
+    "description": "Regular expression for matching a shebang line",
+    "weeklyDownloads": 30000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "which",
+    "version": "2.0.2",
+    "description": "Like which(1) unix command",
+    "weeklyDownloads": 30000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": [
+      {
+        "name": "isexe",
+        "range": "^2.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "isexe",
+    "version": "2.0.0",
+    "description": "Minimal module to check if a file is executable",
+    "weeklyDownloads": 30000000,
+    "license": "ISC",
+    "deprecated": false,
+    "maintainers": [
+      "dmcallister"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "word-wrap",
+    "version": "1.2.3",
+    "description": "Wrap words to a specified length",
+    "weeklyDownloads": 20000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "jbowden"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "decode-uri-component",
+    "version": "0.2.0",
+    "description": "A better decodeURIComponent",
+    "weeklyDownloads": 18000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "sindre-k"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "path-parse",
+    "version": "1.0.6",
+    "description": "Node.js path.parse() ponyfill",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pdesai"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "resolve",
+    "version": "1.22.2",
+    "description": "Resolve like require.resolve() on behalf of files asynchronously",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": [
+      {
+        "name": "path-parse",
+        "range": "^1.0.6",
+        "scope": "prod"
+      },
+      {
+        "name": "is-core-module",
+        "range": "^2.12.0",
+        "scope": "prod"
+      },
+      {
+        "name": "supports-preserve-symlinks-flag",
+        "range": "^1.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "is-core-module",
+    "version": "2.12.0",
+    "description": "Is this specifier a node.js core module?",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": [
+      {
+        "name": "has",
+        "range": "^1.0.3",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "has",
+    "version": "1.0.3",
+    "description": "Object.prototype.hasOwnProperty.call shortcut",
+    "weeklyDownloads": 29000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": [
+      {
+        "name": "function-bind",
+        "range": "^1.1.1",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "supports-preserve-symlinks-flag",
+    "version": "1.0.0",
+    "description": "Determine if the current node version supports --preserve-symlinks",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "eslint",
+    "version": "8.41.0",
+    "description": "An AST-based pattern checker for JavaScript",
+    "weeklyDownloads": 28000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "hnakamura",
+      "kmurthy"
+    ],
+    "dependencies": [
+      {
+        "name": "ajv",
+        "range": "^6.12.6",
+        "scope": "prod"
+      },
+      {
+        "name": "chalk",
+        "range": "^4.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "cross-spawn",
+        "range": "^7.0.3",
+        "scope": "prod"
+      },
+      {
+        "name": "glob-parent",
+        "range": "^5.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "minimatch",
+        "range": "^3.0.5",
+        "scope": "prod"
+      },
+      {
+        "name": "lodash.merge",
+        "range": "^4.6.2",
+        "scope": "prod"
+      },
+      {
+        "name": "semver",
+        "range": "^7.3.8",
+        "scope": "prod"
+      },
+      {
+        "name": "strip-ansi",
+        "range": "^6.0.1",
+        "scope": "prod"
+      },
+      {
+        "name": "debug",
+        "range": "^4.3.4",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "jest",
+    "version": "29.5.0",
+    "description": "Delightful JavaScript Testing",
+    "weeklyDownloads": 20000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "yliang",
+      "j-park"
+    ],
+    "dependencies": [
+      {
+        "name": "jest-worker",
+        "range": "^27.5.1",
+        "scope": "prod"
+      },
+      {
+        "name": "chalk",
+        "range": "^4.1.2",
+        "scope": "prod"
+      },
+      {
+        "name": "graceful-fs",
+        "range": "^4.2.11",
+        "scope": "prod"
+      },
+      {
+        "name": "micromatch",
+        "range": "^4.0.5",
+        "scope": "prod"
+      },
+      {
+        "name": "semver",
+        "range": "^7.3.8",
+        "scope": "prod"
+      },
+      {
+        "name": "@babel/core",
+        "range": "^7.21.8",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "typescript",
+    "version": "5.0.4",
+    "description": "TypeScript is a language for application scale JavaScript development",
+    "weeklyDownloads": 32000000,
+    "license": "Apache-2.0",
+    "deprecated": false,
+    "maintainers": [
+      "wchen",
+      "gsorensen"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "prettier",
+    "version": "2.8.8",
+    "description": "Prettier is an opinionated code formatter",
+    "weeklyDownloads": 22000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "mdubois"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "stripe",
+    "version": "12.5.0",
+    "description": "Stripe API wrapper",
+    "weeklyDownloads": 1500000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "nrahimi"
+    ],
+    "dependencies": [
+      {
+        "name": "qs",
+        "range": "^6.11.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "nodemailer",
+    "version": "6.9.2",
+    "description": "Easy as cake e-mail sending from your Node.js applications",
+    "weeklyDownloads": 3000000,
+    "license": "MIT-0",
+    "deprecated": false,
+    "maintainers": [
+      "vhaugen"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "bull",
+    "version": "4.10.4",
+    "description": "Job manager backed by Redis",
+    "weeklyDownloads": 1200000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ssalvatierra"
+    ],
+    "dependencies": [
+      {
+        "name": "redis",
+        "range": "^4.6.6",
+        "scope": "prod"
+      },
+      {
+        "name": "cron-parser",
+        "range": "^4.8.1",
+        "scope": "prod"
+      },
+      {
+        "name": "uuid",
+        "range": "^9.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "lodash",
+        "range": "^4.17.20",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "cron-parser",
+    "version": "4.8.1",
+    "description": "Node.js library for parsing crontab instructions",
+    "weeklyDownloads": 2500000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "ssalvatierra"
+    ],
+    "dependencies": [
+      {
+        "name": "luxon",
+        "range": "^3.3.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "luxon",
+    "version": "3.3.0",
+    "description": "Immutable date wrapper",
+    "weeklyDownloads": 8000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tanaka-s"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "socket.io",
+    "version": "4.6.1",
+    "description": "Node.js realtime framework server",
+    "weeklyDownloads": 5000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pkowalski"
+    ],
+    "dependencies": [
+      {
+        "name": "engine.io",
+        "range": "^6.4.2",
+        "scope": "prod"
+      },
+      {
+        "name": "socket.io-parser",
+        "range": "^4.2.4",
+        "scope": "prod"
+      },
+      {
+        "name": "debug",
+        "range": "^4.3.4",
+        "scope": "prod"
+      },
+      {
+        "name": "cors",
+        "range": "^2.8.5",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "engine.io",
+    "version": "6.4.2",
+    "description": "The realtime engine behind Socket.IO",
+    "weeklyDownloads": 5000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pkowalski"
+    ],
+    "dependencies": [
+      {
+        "name": "ws",
+        "range": "^8.13.0",
+        "scope": "prod"
+      },
+      {
+        "name": "debug",
+        "range": "^4.3.4",
+        "scope": "prod"
+      },
+      {
+        "name": "cors",
+        "range": "^2.8.5",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "socket.io-parser",
+    "version": "4.2.4",
+    "description": "socket.io protocol parser",
+    "weeklyDownloads": 5000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "pkowalski"
+    ],
+    "dependencies": [
+      {
+        "name": "debug",
+        "range": "^4.3.4",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "sharp",
+    "version": "0.32.1",
+    "description": "High performance Node.js image processing",
+    "weeklyDownloads": 5000000,
+    "license": "Apache-2.0",
+    "deprecated": false,
+    "maintainers": [
+      "tolsen"
+    ],
+    "dependencies": [
+      {
+        "name": "semver",
+        "range": "^7.3.8",
+        "scope": "prod"
+      },
+      {
+        "name": "node-addon-api",
+        "range": "^5.1.0",
+        "scope": "prod"
+      },
+      {
+        "name": "tar",
+        "range": "^6.1.11",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "handlebars",
+    "version": "4.7.7",
+    "description": "Handlebars provides the power necessary to let you build semantic templates",
+    "weeklyDownloads": 12000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "wchen"
+    ],
+    "dependencies": [
+      {
+        "name": "minimist",
+        "range": "^1.2.5",
+        "scope": "prod"
+      },
+      {
+        "name": "neo-async",
+        "range": "^2.6.2",
+        "scope": "prod"
+      },
+      {
+        "name": "source-map",
+        "range": "^0.6.1",
+        "scope": "prod"
+      },
+      {
+        "name": "wordwrap",
+        "range": "^1.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "neo-async",
+    "version": "2.6.2",
+    "description": "Neo-Async is a drop-in replacement for Async",
+    "weeklyDownloads": 22000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "hnakamura"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "wordwrap",
+    "version": "1.0.0",
+    "description": "Wrap those words",
+    "weeklyDownloads": 12000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "tkravitz"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "csv-parse",
+    "version": "5.4.0",
+    "description": "CSV parsing implementing the Node.js stream API",
+    "weeklyDownloads": 3000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "gbaptiste"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "fast-xml-parser",
+    "version": "4.2.2",
+    "description": "Validate XML, parse XML and build XML rapidly",
+    "weeklyDownloads": 9000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "arjun-n"
+    ],
+    "dependencies": [
+      {
+        "name": "strnum",
+        "range": "^1.0.5",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "strnum",
+    "version": "1.0.5",
+    "description": "Parse string to number based on configuration",
+    "weeklyDownloads": 9000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "arjun-n"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "amqplib",
+    "version": "0.10.3",
+    "description": "An AMQP 0-9-1 (e.g., RabbitMQ) library and client",
+    "weeklyDownloads": 1000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rkovacs"
+    ],
+    "dependencies": [
+      {
+        "name": "buffer-more-ints",
+        "range": "^1.0.0",
+        "scope": "prod"
+      },
+      {
+        "name": "url-parse",
+        "range": "^1.5.10",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "buffer-more-ints",
+    "version": "1.0.0",
+    "description": "Add support for more integer widths to Buffer",
+    "weeklyDownloads": 1000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "rkovacs"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "url-parse",
+    "version": "1.5.10",
+    "description": "Small footprint URL parser that works seamlessly across Node.js and browser",
+    "weeklyDownloads": 12000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "gbaptiste"
+    ],
+    "dependencies": [
+      {
+        "name": "querystringify",
+        "range": "^2.2.0",
+        "scope": "prod"
+      },
+      {
+        "name": "requires-port",
+        "range": "^1.0.0",
+        "scope": "prod"
+      }
+    ]
+  },
+  {
+    "name": "querystringify",
+    "version": "2.2.0",
+    "description": "Querystringify - Small, simple but powerful query string parser",
+    "weeklyDownloads": 12000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "gbaptiste"
+    ],
+    "dependencies": []
+  },
+  {
+    "name": "requires-port",
+    "version": "1.0.0",
+    "description": "Check if a protocol requires a certain port number",
+    "weeklyDownloads": 12000000,
+    "license": "MIT",
+    "deprecated": false,
+    "maintainers": [
+      "gbaptiste"
+    ],
+    "dependencies": []
+  }
+]
